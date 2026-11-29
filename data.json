@@ -5954,5 +5954,13 @@
   "id": "tg-868",
   "time": 1795931940000,
   "type": "wake"
+ },
+ {
+  "id": "tg-869",
+  "time": 1795932900000,
+  "type": "solids",
+  "food": "oatmeal cereal with1/2 yolk till 2.25pm",
+  "amount": "1 tbsp",
+  "note": "1 tbsp"
  }
 ]
