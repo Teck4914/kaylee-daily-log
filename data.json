@@ -6002,5 +6002,12 @@
   "id": "tg-875",
   "time": 1795944900000,
   "type": "wake"
+ },
+ {
+  "id": "tg-876",
+  "time": 1795955100000,
+  "type": "bottle",
+  "ml": 110,
+  "milk": "formula"
  }
 ]
