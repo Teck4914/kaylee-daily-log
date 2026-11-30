@@ -6042,5 +6042,13 @@
   "id": "tg-882",
   "time": 1795995000000,
   "type": "wake"
+ },
+ {
+  "id": "tg-883",
+  "time": 1795996200000,
+  "type": "solids",
+  "food": "oatmeal cereal with banana puree till 8.05am",
+  "amount": "1 tbsp",
+  "note": "1 tbsp"
  }
 ]
