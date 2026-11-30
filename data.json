@@ -6021,7 +6021,8 @@
   "id": "tg-878",
   "time": 1795959900000,
   "type": "sleep",
-  "sleep": "nap"
+  "sleep": "night",
+  "end": 1795995000000
  },
  {
   "id": "tg-879",
@@ -6036,5 +6037,10 @@
   "type": "bottle",
   "ml": 60,
   "milk": "formula"
+ },
+ {
+  "id": "tg-882",
+  "time": 1795995000000,
+  "type": "wake"
  }
 ]
