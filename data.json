@@ -6110,5 +6110,13 @@
   "id": "tg-890",
   "time": 1796025060000,
   "type": "wake"
+ },
+ {
+  "id": "tg-891",
+  "time": 1796027400000,
+  "type": "solids",
+  "food": "rice cereal with carrot and 1/2 yolk puree till 4.40pm",
+  "amount": "1 tbsp",
+  "note": "1 tbsp"
  }
 ]
