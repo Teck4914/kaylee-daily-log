@@ -6257,5 +6257,12 @@
   "time": 1796114100000,
   "type": "solids",
   "food": "23g of 1/2yolk with carrot, beef and rice cereal till 4.50pm"
+ },
+ {
+  "id": "tg-923",
+  "time": 1796121900000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
