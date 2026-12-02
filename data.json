@@ -6375,5 +6375,25 @@
   "time": 1796190600000,
   "type": "solids",
   "food": "25g of beef, carrot, spinach puree with 2 tablespoon rice cereal till 2.05pm"
+ },
+ {
+  "id": "tg-945",
+  "time": 1796198400000,
+  "type": "bottle",
+  "ml": 120,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-945-2",
+  "time": 1796199300000,
+  "type": "bottle",
+  "ml": 10,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-945-3",
+  "time": 1796199900000,
+  "type": "sleep",
+  "sleep": "nap"
  }
 ]
