@@ -6343,5 +6343,12 @@
   "time": 1796176200000,
   "type": "solids",
   "food": "65.5g of 1/2 yolk with 1 tablespoon oatmeal cereal with banana puree till 10.05am"
+ },
+ {
+  "id": "tg-940",
+  "time": 1796182800000,
+  "type": "bottle",
+  "ml": 120,
+  "milk": "breast"
  }
 ]
