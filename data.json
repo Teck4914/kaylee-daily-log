@@ -6369,5 +6369,11 @@
   "id": "tg-943",
   "time": 1796187600000,
   "type": "wake"
+ },
+ {
+  "id": "tg-944",
+  "time": 1796190600000,
+  "type": "solids",
+  "food": "25g of beef, carrot, spinach puree with 2 tablespoon rice cereal till 2.05pm"
  }
 ]
