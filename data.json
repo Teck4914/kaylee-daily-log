@@ -6548,5 +6548,12 @@
   "food": "rice cereal with spinach puree till 6.10pm",
   "amount": "1 tbsp",
   "note": "1 tbsp"
+ },
+ {
+  "id": "tg-972",
+  "time": 1796297700000,
+  "type": "bottle",
+  "ml": 70,
+  "milk": "formula"
  }
 ]
