@@ -6467,5 +6467,11 @@
   "id": "tg-956",
   "time": 1796258100000,
   "type": "wake"
+ },
+ {
+  "id": "tg-957",
+  "time": 1796259600000,
+  "type": "solids",
+  "food": "30g of 1 tablespoon oatmeal cereal with banana and 1/2yolk till 9.15am"
  }
 ]
