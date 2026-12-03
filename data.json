@@ -6540,5 +6540,13 @@
   "id": "tg-970",
   "time": 1796291280000,
   "type": "wake"
+ },
+ {
+  "id": "tg-971",
+  "time": 1796292000000,
+  "type": "solids",
+  "food": "rice cereal with spinach puree till 6.10pm",
+  "amount": "1 tbsp",
+  "note": "1 tbsp"
  }
 ]
