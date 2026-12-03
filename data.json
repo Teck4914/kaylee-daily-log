@@ -6513,5 +6513,13 @@
   "id": "tg-966",
   "time": 1796277300000,
   "type": "wake"
+ },
+ {
+  "id": "tg-967",
+  "time": 1796277900000,
+  "type": "solids",
+  "food": "rice cereal with1/2 carrot/spinach puree and 1/2 yolk till 2.30pm",
+  "amount": "1 tbsp",
+  "note": "1 tbsp"
  }
 ]
