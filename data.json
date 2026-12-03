@@ -6473,5 +6473,12 @@
   "time": 1796259600000,
   "type": "solids",
   "food": "30g of 1 tablespoon oatmeal cereal with banana and 1/2yolk till 9.15am"
+ },
+ {
+  "id": "tg-959",
+  "time": 1796263200000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
