@@ -6627,5 +6627,12 @@
   "time": 1796352300000,
   "type": "solids",
   "food": "28g of 1 tablespoon oatmeal cereal with 1/2 yolk and sweet potato puree till 11am"
+ },
+ {
+  "id": "tg-987",
+  "time": 1796360700000,
+  "type": "bottle",
+  "ml": 30,
+  "milk": "breast"
  }
 ]
