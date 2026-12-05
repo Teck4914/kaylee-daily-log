@@ -6739,5 +6739,12 @@
   "time": 1796436000000,
   "type": "solids",
   "food": "1 and 1/2 tablespoon oatmeal cereal with 1 broccoli florets puree till 10.13am"
+ },
+ {
+  "id": "tg-1003",
+  "time": 1796441100000,
+  "type": "bottle",
+  "ml": 20,
+  "milk": "breast"
  }
 ]
