@@ -6772,5 +6772,11 @@
   "id": "tg-1008",
   "time": 1796452980000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1009",
+  "time": 1796454600000,
+  "type": "solids",
+  "food": "38g of 2 tablespoon rice cereal with 1 floret of broccoli and beef puree till 3.30pm"
  }
 ]
