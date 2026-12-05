@@ -6778,5 +6778,12 @@
   "time": 1796454600000,
   "type": "solids",
   "food": "38g of 2 tablespoon rice cereal with 1 floret of broccoli and beef puree till 3.30pm"
+ },
+ {
+  "id": "tg-1011",
+  "time": 1796462700000,
+  "type": "bottle",
+  "ml": 80,
+  "milk": "formula"
  }
 ]
