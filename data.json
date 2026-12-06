@@ -6884,6 +6884,18 @@
   "id": "tg-1026",
   "time": 1796536320000,
   "type": "sleep",
-  "sleep": "nap"
+  "sleep": "nap",
+  "end": 1796541900000
+ },
+ {
+  "id": "tg-1027",
+  "time": 1796541900000,
+  "type": "wake"
+ },
+ {
+  "id": "tg-1027-2",
+  "time": 1796544000000,
+  "type": "solids",
+  "food": "47.5g of 2 tablespoon rice cereal with brocolli and 1/2 yolk puree till 4.30pm"
  }
 ]
