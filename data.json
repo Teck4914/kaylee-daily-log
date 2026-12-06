@@ -6825,5 +6825,13 @@
   "id": "tg-1018",
   "time": 1796511600000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1019",
+  "time": 1796513400000,
+  "type": "solids",
+  "food": "oatmeal cereal with apple and blueberry puree till 7.45pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
