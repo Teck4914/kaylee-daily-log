@@ -6833,5 +6833,19 @@
   "food": "oatmeal cereal with apple and blueberry puree till 7.45pm",
   "amount": "2 tbsp",
   "note": "2 tbsp"
+ },
+ {
+  "id": "tg-1020",
+  "time": 1796519700000,
+  "type": "bottle",
+  "ml": 40,
+  "milk": "formula"
+ },
+ {
+  "id": "tg-1020-2",
+  "time": 1796520600000,
+  "type": "bottle",
+  "ml": 90,
+  "milk": "breast"
  }
 ]
