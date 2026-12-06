@@ -6897,5 +6897,12 @@
   "time": 1796544000000,
   "type": "solids",
   "food": "47.5g of 2 tablespoon rice cereal with brocolli and 1/2 yolk puree till 4.30pm"
+ },
+ {
+  "id": "tg-1028",
+  "time": 1796550240000,
+  "type": "bottle",
+  "ml": 120,
+  "milk": "formula"
  }
 ]
