@@ -6872,5 +6872,12 @@
   "type": "bottle",
   "ml": 140,
   "milk": "breast"
+ },
+ {
+  "id": "tg-1025",
+  "time": 1796535600000,
+  "type": "bottle",
+  "ml": 40,
+  "milk": "breast"
  }
 ]
