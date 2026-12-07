@@ -6958,6 +6958,14 @@
   "type": "wake"
  },
  {
+  "id": "tg-1039",
+  "time": 1796607300000,
+  "type": "solids",
+  "food": "oatmeal cereal with 1/2 yolk till 9.55am",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
+ },
+ {
   "id": "tg-1038",
   "time": 1796612700000,
   "type": "bottle",
