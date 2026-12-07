@@ -7030,5 +7030,26 @@
   "food": "rice cereal with beef and broccoli puree till 6.25pm",
   "amount": "1 tbsp",
   "note": "1 tbsp"
+ },
+ {
+  "id": "tg-1050",
+  "time": 1796641200000,
+  "type": "bottle",
+  "ml": 70,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-1050-2",
+  "time": 1796643900000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
+ },
+ {
+  "id": "tg-1050-3",
+  "time": 1796650200000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
