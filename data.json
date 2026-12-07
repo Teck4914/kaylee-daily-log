@@ -7003,5 +7003,12 @@
   "time": 1796623800000,
   "type": "solids",
   "food": "212g if 1 tablespoon rice cereal with brocolli, 1/2 yolk and beef puree till 2.30pm"
+ },
+ {
+  "id": "tg-1046",
+  "time": 1796630280000,
+  "type": "bottle",
+  "ml": 100,
+  "milk": "breast"
  }
 ]
