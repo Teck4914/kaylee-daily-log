@@ -7149,5 +7149,13 @@
   "id": "tg-1059-3",
   "time": 1796705100000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1060",
+  "time": 1796708100000,
+  "type": "solids",
+  "food": "rich cereal with brocolli and half yolk puree till 1.55pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
