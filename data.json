@@ -7197,5 +7197,13 @@
   "id": "tg-1065",
   "time": 1796721000000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1066",
+  "time": 1796722200000,
+  "type": "solids",
+  "food": "rice cereal with brocolli puree till 5.45pm",
+  "amount": "1 tbsp",
+  "note": "1 tbsp"
  }
 ]
