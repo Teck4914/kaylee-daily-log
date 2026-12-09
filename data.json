@@ -7328,5 +7328,12 @@
   "food": "rice cereal with sweet potato and broccoli puree till 4.15pm",
   "amount": "1 tbsp",
   "note": "1 tbsp"
+ },
+ {
+  "id": "tg-1086",
+  "time": 1796810100000,
+  "type": "bottle",
+  "ml": 20,
+  "milk": "breast"
  }
 ]
