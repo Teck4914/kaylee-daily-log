@@ -7159,13 +7159,6 @@
   "note": "2 tbsp"
  },
  {
-  "id": "tg-1081",
-  "time": 1796709480000,
-  "type": "bottle",
-  "ml": 60,
-  "milk": "formula"
- },
- {
   "id": "tg-1061",
   "time": 1796712600000,
   "type": "bottle",
@@ -7301,5 +7294,12 @@
   "type": "bottle",
   "ml": 60,
   "milk": "breast"
+ },
+ {
+  "id": "tg-1081",
+  "time": 1796792280000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
