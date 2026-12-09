@@ -7320,5 +7320,13 @@
   "id": "tg-1084",
   "time": 1796801400000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1085",
+  "time": 1796802300000,
+  "type": "solids",
+  "food": "rice cereal with sweet potato and broccoli puree till 4.15pm",
+  "amount": "1 tbsp",
+  "note": "1 tbsp"
  }
 ]
