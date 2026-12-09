@@ -7279,5 +7279,13 @@
   "id": "tg-1078",
   "time": 1796782680000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1079",
+  "time": 1796787000000,
+  "type": "solids",
+  "food": "rice cereal with beef and broccoli and 1/2 yolk puree till 11.50am",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
