@@ -7414,5 +7414,20 @@
   "id": "tg-1097",
   "time": 1796867700000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1098",
+  "time": 1796871600000,
+  "type": "solids",
+  "food": "of rice cereal with fish and sweet potato and 1/2 yolk puree till 11.30am",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
+ },
+ {
+  "id": "tg-1098-2",
+  "time": 1796876700000,
+  "type": "bottle",
+  "ml": 150,
+  "milk": "breast"
  }
 ]
