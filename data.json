@@ -7402,5 +7402,11 @@
   "time": 1796861100000,
   "type": "solids",
   "food": "1 tabelspoon oatmeal cereal with 1/2 yolk and banana puree till 8.25am"
+ },
+ {
+  "id": "tg-1096",
+  "time": 1796864400000,
+  "type": "sleep",
+  "sleep": "nap"
  }
 ]
