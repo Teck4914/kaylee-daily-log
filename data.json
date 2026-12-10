@@ -7448,5 +7448,13 @@
   "id": "tg-1100",
   "time": 1796887500000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1101",
+  "time": 1796888700000,
+  "type": "solids",
+  "food": "beef with pumpkin puree and rice cereal till 4.10pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
