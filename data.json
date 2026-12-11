@@ -7557,5 +7557,13 @@
   "id": "tg-1112",
   "time": 1796975820000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1113",
+  "time": 1796977200000,
+  "type": "solids",
+  "food": "beef and sweet potato puree till 4.45pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
