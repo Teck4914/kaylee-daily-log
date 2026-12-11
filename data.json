@@ -7526,6 +7526,14 @@
  },
  {
   "id": "tg-1109",
+  "time": 1796962500000,
+  "type": "solids",
+  "food": "rice cereal with pumkin and 10g fish puree til 12.40pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
+ },
+ {
+  "id": "tg-1109-2",
   "time": 1796967300000,
   "type": "bottle",
   "ml": 140,
