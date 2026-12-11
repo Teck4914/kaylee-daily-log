@@ -7598,5 +7598,13 @@
   "id": "tg-1119",
   "time": 1797026700000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1120",
+  "time": 1797029100000,
+  "type": "solids",
+  "food": "oatmeal cereal with 1/3 banana puree till 7.10am",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
