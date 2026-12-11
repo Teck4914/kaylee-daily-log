@@ -7585,5 +7585,12 @@
   "time": 1796990100000,
   "type": "sleep",
   "sleep": "nap"
+ },
+ {
+  "id": "tg-1117",
+  "time": 1796999400000,
+  "type": "bottle",
+  "ml": 100,
+  "milk": "formula"
  }
 ]
