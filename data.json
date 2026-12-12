@@ -7673,5 +7673,13 @@
   "id": "tg-1125",
   "time": 1797058680000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1126",
+  "time": 1797060000000,
+  "type": "solids",
+  "food": "rice cereal with beef and sweet potato puree till 3.50pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
