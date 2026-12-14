@@ -7948,5 +7948,13 @@
   "id": "tg-1159",
   "time": 1797242400000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1160",
+  "time": 1797242700000,
+  "type": "solids",
+  "food": "rice cereal and 1 orange slice toll 6.25pm",
+  "amount": "3 tbsp",
+  "note": "3 tbsp"
  }
 ]
