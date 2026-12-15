@@ -8028,5 +8028,12 @@
   "time": 1797300300000,
   "type": "solids",
   "food": "1 and a half tablespoon rice cereal with fish (15g), 1/2 yolk and pumpkin puree till 10.25am"
+ },
+ {
+  "id": "tg-1171",
+  "time": 1797306300000,
+  "type": "bottle",
+  "ml": 90,
+  "milk": "breast"
  }
 ]
