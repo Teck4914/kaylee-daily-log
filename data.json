@@ -8042,5 +8042,12 @@
   "type": "bottle",
   "ml": 60,
   "milk": "formula"
+ },
+ {
+  "id": "tg-1173",
+  "time": 1797309300000,
+  "type": "bottle",
+  "ml": 30,
+  "milk": "breast"
  }
 ]
