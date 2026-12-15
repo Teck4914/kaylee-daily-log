@@ -8061,5 +8061,27 @@
   "id": "tg-1175",
   "time": 1797316740000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1176",
+  "time": 1797318900000,
+  "type": "solids",
+  "food": "of rice cereal with pumpkin and beef puree till 3.35pm",
+  "amount": "3 tbsp",
+  "note": "3 tbsp"
+ },
+ {
+  "id": "tg-1176-2",
+  "time": 1797324900000,
+  "type": "bottle",
+  "ml": 30,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-1176-3",
+  "time": 1797325800000,
+  "type": "bottle",
+  "ml": 120,
+  "milk": "formula"
  }
 ]
