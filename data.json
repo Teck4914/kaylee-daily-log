@@ -8192,5 +8192,13 @@
   "time": 1797397500000,
   "type": "sleep",
   "sleep": "nap"
+ },
+ {
+  "id": "tg-1194",
+  "time": 1797408000000,
+  "type": "solids",
+  "food": "rice cereal with beef and pumpkin puree till 4.10pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
