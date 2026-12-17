@@ -8308,5 +8308,19 @@
   "food": "rice cereal with fish / pumpkin and carrot puree till 1.35pm",
   "amount": "3 tbsp",
   "note": "3 tbsp"
+ },
+ {
+  "id": "tg-1212",
+  "time": 1797489000000,
+  "type": "bottle",
+  "ml": 90,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-1212-2",
+  "time": 1797489900000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "breast"
  }
 ]
