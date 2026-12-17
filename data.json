@@ -8267,5 +8267,19 @@
   "food": "oatmeal cereal with 1/2 yolk till 8.40am",
   "amount": "2 tbsp",
   "note": "2 tbsp"
+ },
+ {
+  "id": "tg-1207",
+  "time": 1797473100000,
+  "type": "bottle",
+  "ml": 80,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-1207-2",
+  "time": 1797474300000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
