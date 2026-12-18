@@ -8416,5 +8416,26 @@
   "time": 1797549000000,
   "type": "solids",
   "food": "2 and a 1/2 tablespoon oatmeal cereal with 1 yolk till 7.30am"
+ },
+ {
+  "id": "tg-1225",
+  "time": 1797554700000,
+  "type": "bottle",
+  "ml": 40,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-1225-2",
+  "time": 1797555000000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
+ },
+ {
+  "id": "tg-1225-3",
+  "time": 1797556800000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
