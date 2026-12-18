@@ -8496,5 +8496,19 @@
   "food": "oatmeal cereal till 5.45pm",
   "amount": "2 tbsp",
   "note": "2 tbsp"
+ },
+ {
+  "id": "tg-1234",
+  "time": 1797588600000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-1234-2",
+  "time": 1797590700000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
