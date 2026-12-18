@@ -8493,6 +8493,8 @@
   "id": "tg-1233",
   "time": 1797586200000,
   "type": "solids",
-  "food": "2 tablesoiin oatmeal cereal till 5.45pm"
+  "food": "oatmeal cereal till 5.45pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
