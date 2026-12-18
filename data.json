@@ -8488,5 +8488,11 @@
   "id": "tg-1232",
   "time": 1797580800000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1233",
+  "time": 1797586200000,
+  "type": "solids",
+  "food": "2 tablesoiin oatmeal cereal till 5.45pm"
  }
 ]
