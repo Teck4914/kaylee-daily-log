@@ -8617,5 +8617,13 @@
   "id": "tg-1246",
   "time": 1797664320000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1247",
+  "time": 1797664800000,
+  "type": "solids",
+  "food": "fish and pumpkin puree with rice cereal till 3.40pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
