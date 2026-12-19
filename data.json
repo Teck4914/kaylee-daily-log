@@ -8522,7 +8522,8 @@
   "id": "tg-1237",
   "time": 1797594000000,
   "type": "sleep",
-  "sleep": "nap"
+  "sleep": "night",
+  "end": 1797632400000
  },
  {
   "id": "tg-1238",
@@ -8537,5 +8538,25 @@
   "type": "bottle",
   "ml": 30,
   "milk": "formula"
+ },
+ {
+  "id": "tg-1240",
+  "time": 1797625800000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
+ },
+ {
+  "id": "tg-1240-2",
+  "time": 1797632400000,
+  "type": "wake"
+ },
+ {
+  "id": "tg-1240-3",
+  "time": 1797635400000,
+  "type": "solids",
+  "food": "of oatmeal ceral with 1 yolk till 7.30am",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
