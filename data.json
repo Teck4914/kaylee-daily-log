@@ -8625,5 +8625,12 @@
   "food": "fish and pumpkin puree with rice cereal till 3.40pm",
   "amount": "2 tbsp",
   "note": "2 tbsp"
+ },
+ {
+  "id": "tg-1248",
+  "time": 1797670800000,
+  "type": "bottle",
+  "ml": 90,
+  "milk": "formula"
  }
 ]
