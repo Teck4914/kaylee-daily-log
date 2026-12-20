@@ -8711,5 +8711,13 @@
   "id": "tg-1256",
   "time": 1797736500000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1257",
+  "time": 1797740700000,
+  "type": "solids",
+  "food": "apple puree with 1 yolk to 1pm",
+  "amount": "3 tbsp",
+  "note": "3 tbsp"
  }
 ]
