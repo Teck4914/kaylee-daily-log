@@ -8719,5 +8719,12 @@
   "food": "apple puree with 1 yolk to 1pm",
   "amount": "3 tbsp",
   "note": "3 tbsp"
+ },
+ {
+  "id": "tg-1258",
+  "time": 1797745500000,
+  "type": "bottle",
+  "ml": 130,
+  "milk": "breast"
  }
 ]
