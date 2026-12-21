@@ -8909,5 +8909,11 @@
   "type": "bottle",
   "ml": 20,
   "milk": "formula"
+ },
+ {
+  "id": "tg-1284",
+  "time": 1797894900000,
+  "type": "solids",
+  "food": "halal avocado"
  }
 ]
