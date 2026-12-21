@@ -8827,5 +8827,13 @@
   "id": "tg-1272",
   "time": 1797825900000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1273",
+  "time": 1797827700000,
+  "type": "solids",
+  "food": "fish/ sweet potato and carrot puree till 1.10pm",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
