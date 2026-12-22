@@ -8975,5 +8975,13 @@
   "id": "tg-1291",
   "time": 1797924300000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1292",
+  "time": 1797931800000,
+  "type": "solids",
+  "food": "oatmeal cereal with avocado and 1/2 yolk till 6pm",
+  "amount": "4 tbsp",
+  "note": "4 tbsp"
  }
 ]
