@@ -8941,5 +8941,13 @@
   "id": "tg-1287",
   "time": 1797906000000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1288",
+  "time": 1797910200000,
+  "type": "solids",
+  "food": "rice cereal and fish with yolk and avocado cereal till 11.50am",
+  "amount": "4 tbsp",
+  "note": "4 tbsp"
  }
 ]
