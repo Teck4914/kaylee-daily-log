@@ -8915,5 +8915,12 @@
   "time": 1797894900000,
   "type": "solids",
   "food": "half tablespoon avocado till 8am"
+ },
+ {
+  "id": "tg-1285",
+  "time": 1797899400000,
+  "type": "bottle",
+  "ml": 40,
+  "milk": "formula"
  }
 ]
