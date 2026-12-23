@@ -9125,7 +9125,8 @@
   "id": "tg-1314",
   "time": 1798020000000,
   "type": "sleep",
-  "sleep": "nap"
+  "sleep": "nap",
+  "end": 1798067460000
  },
  {
   "id": "tg-1315",
@@ -9133,5 +9134,10 @@
   "type": "bottle",
   "ml": 90,
   "milk": "breast"
+ },
+ {
+  "id": "tg-1317",
+  "time": 1798067460000,
+  "type": "wake"
  }
 ]
