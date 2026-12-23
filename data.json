@@ -9057,5 +9057,13 @@
   "id": "tg-1304",
   "time": 1797989100000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1305",
+  "time": 1797993300000,
+  "type": "solids",
+  "food": "oatmeal cereal with beef and carrot puree till 11am",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
