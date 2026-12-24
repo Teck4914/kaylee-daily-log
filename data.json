@@ -9221,5 +9221,13 @@
   "id": "tg-1330",
   "time": 1798096500000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1331",
+  "time": 1798098600000,
+  "type": "solids",
+  "food": "of avocado and fish puree till 4.20pm",
+  "amount": "4 tbsp",
+  "note": "4 tbsp"
  }
 ]
