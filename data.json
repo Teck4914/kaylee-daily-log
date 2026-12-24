@@ -9173,5 +9173,13 @@
   "id": "tg-1322",
   "time": 1798079520000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1323",
+  "time": 1798082100000,
+  "type": "solids",
+  "food": "oatmeal cereal with 15g fish, carrot and 1/2 yolk puree till 12pm",
+  "amount": "4 tbsp",
+  "note": "4 tbsp"
  }
 ]
