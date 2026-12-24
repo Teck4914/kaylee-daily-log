@@ -9139,5 +9139,13 @@
   "id": "tg-1317",
   "time": 1798067460000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1318",
+  "time": 1798068900000,
+  "type": "solids",
+  "food": "oatmeal cereal with avocado puree till 8am",
+  "amount": "3 tbsp",
+  "note": "3 tbsp"
  }
 ]
