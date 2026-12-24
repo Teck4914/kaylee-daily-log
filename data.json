@@ -9181,5 +9181,12 @@
   "food": "oatmeal cereal with 15g fish, carrot and 1/2 yolk puree till 12pm",
   "amount": "4 tbsp",
   "note": "4 tbsp"
+ },
+ {
+  "id": "tg-1324",
+  "time": 1798088400000,
+  "type": "bottle",
+  "ml": 30,
+  "milk": "breast"
  }
 ]
