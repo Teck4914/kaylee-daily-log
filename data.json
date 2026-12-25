@@ -9317,5 +9317,13 @@
   "id": "tg-1345",
   "time": 1798168320000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1346",
+  "time": 1798171800000,
+  "type": "solids",
+  "food": "of spinach and fish puree will 12.20pm",
+  "amount": "3 tbsp",
+  "note": "3 tbsp"
  }
 ]
