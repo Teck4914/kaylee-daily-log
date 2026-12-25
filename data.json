@@ -9291,5 +9291,12 @@
   "food": "of oatmeal cereal with 1 yolk till 8.20am",
   "amount": "3 tbsp",
   "note": "3 tbsp"
+ },
+ {
+  "id": "tg-1342",
+  "time": 1798161600000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
