@@ -9495,5 +9495,12 @@
   "food": "oatmeal cereal with fish and spinach puree till 4.07pm",
   "amount": "3 tbsp",
   "note": "3 tbsp"
+ },
+ {
+  "id": "tg-1372",
+  "time": 1798278000000,
+  "type": "bottle",
+  "ml": 90,
+  "milk": "formula"
  }
 ]
