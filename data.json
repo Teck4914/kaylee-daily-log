@@ -9576,5 +9576,13 @@
   "id": "tg-1384",
   "time": 1798341900000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1385",
+  "time": 1798343100000,
+  "type": "solids",
+  "food": "oatmeal cereal with fish and spinach puree till 11.55am",
+  "amount": "3 tbsp",
+  "note": "3 tbsp"
  }
 ]
