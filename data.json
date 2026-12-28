@@ -9719,5 +9719,12 @@
   "time": 1798429500000,
   "type": "solids",
   "food": "205.5g of 2 tablespoon oat cereal with fish and spinach puree till 11.58am"
+ },
+ {
+  "id": "tg-1409",
+  "time": 1798434900000,
+  "type": "bottle",
+  "ml": 120,
+  "milk": "formula"
  }
 ]
