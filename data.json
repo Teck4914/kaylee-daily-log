@@ -9673,5 +9673,12 @@
   "food": "oatmeal cereal with 1 yolk and 1/8 banana puree till 7.45am",
   "amount": "3 tbsp",
   "note": "3 tbsp"
+ },
+ {
+  "id": "tg-1401",
+  "time": 1798419000000,
+  "type": "bottle",
+  "ml": 20,
+  "milk": "breast"
  }
 ]
