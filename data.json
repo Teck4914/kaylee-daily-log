@@ -9713,5 +9713,11 @@
   "id": "tg-1407",
   "time": 1798428840000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1408",
+  "time": 1798429500000,
+  "type": "solids",
+  "food": "205.5g of 2 tablespoon oat cereal with fish and spinach puree"
  }
 ]
