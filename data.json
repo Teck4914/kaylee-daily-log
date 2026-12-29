@@ -9820,5 +9820,19 @@
   "time": 1798509480000,
   "type": "sleep",
   "sleep": "nap"
+ },
+ {
+  "id": "tg-1428",
+  "time": 1798519800000,
+  "type": "bottle",
+  "ml": 20,
+  "milk": "breast"
+ },
+ {
+  "id": "tg-1428-2",
+  "time": 1798520700000,
+  "type": "bottle",
+  "ml": 60,
+  "milk": "formula"
  }
 ]
