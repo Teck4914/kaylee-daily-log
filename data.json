@@ -10166,5 +10166,12 @@
   "food": "oatmeal cereal with beef and carrot puree till 4.55pm",
   "amount": "2 tbsp",
   "note": "2 tbsp"
+ },
+ {
+  "id": "tg-1488",
+  "time": 1798714500000,
+  "type": "bottle",
+  "ml": 90,
+  "milk": "formula"
  }
 ]
