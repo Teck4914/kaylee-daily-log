@@ -10268,5 +10268,12 @@
   "food": "beef and carrot with sweet potato puree till 4pm",
   "amount": "3 tbsp",
   "note": "3 tbsp"
+ },
+ {
+  "id": "tg-1505",
+  "time": 1798795500000,
+  "type": "bottle",
+  "ml": 120,
+  "milk": "formula"
  }
 ]
