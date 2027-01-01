@@ -10234,5 +10234,12 @@
   "food": "oatmeal cereal with fish and sweet potato puree till 12.15pm",
   "amount": "2 tbsp",
   "note": "2 tbsp"
+ },
+ {
+  "id": "tg-1500",
+  "time": 1798779300000,
+  "type": "bottle",
+  "ml": 50,
+  "milk": "formula"
  }
 ]
