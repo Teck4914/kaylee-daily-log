@@ -10294,7 +10294,8 @@
   "id": "tg-1508",
   "time": 1798800300000,
   "type": "sleep",
-  "sleep": "nap"
+  "sleep": "nap",
+  "end": 1798839000000
  },
  {
   "id": "tg-1509",
@@ -10302,5 +10303,10 @@
   "type": "bottle",
   "ml": 60,
   "milk": "formula"
+ },
+ {
+  "id": "tg-1511",
+  "time": 1798839000000,
+  "type": "wake"
  }
 ]
