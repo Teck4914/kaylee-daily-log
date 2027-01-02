@@ -10383,5 +10383,13 @@
   "id": "tg-1523",
   "time": 1798871100000,
   "type": "wake"
+ },
+ {
+  "id": "tg-1524",
+  "time": 1798872600000,
+  "type": "solids",
+  "food": "oatmeal cereal with beef/ carrot and pear puree till 3.10pm",
+  "amount": "3 tbsp",
+  "note": "3 tbsp"
  }
 ]
