@@ -10315,5 +10315,13 @@
   "type": "bottle",
   "ml": 60,
   "milk": "formula"
+ },
+ {
+  "id": "tg-1513",
+  "time": 1798842600000,
+  "type": "solids",
+  "food": "oatmeal cereal with 1 yolk till 7am",
+  "amount": "2 tbsp",
+  "note": "2 tbsp"
  }
 ]
